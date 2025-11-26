@@ -13,7 +13,7 @@ c1=0.1
 c2=0.1
 maxgen=5000
 sizepop=50
-D=100
+D=1000
 ub=100
 lb=-100
 x=[]
@@ -121,5 +121,6 @@ xunhuan(cc,:)=yyidwpso
 end
 toc
 delete(p)
+
 
 
